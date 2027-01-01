@@ -1,5 +1,7 @@
 # FuckOnline
 
+> **Discontinued (January 2027).** No more updates or support. What is already published stays available, as is.
+
 Manage the custom online services on a Nintendo Switch running Atmosphère: see what is installed, take it off,
 go back to normal, and manage which account each console profile is linked to. English and Spanish.
 
